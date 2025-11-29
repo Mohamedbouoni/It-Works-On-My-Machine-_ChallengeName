@@ -1,0 +1,15 @@
+.example-component {
+    padding: 1rem;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.example-component h2 {
+    margin-bottom: 0.5rem;
+    color: #667eea;
+}
+
+.example-component p {
+    color: rgba(255, 255, 255, 0.7);
+}
