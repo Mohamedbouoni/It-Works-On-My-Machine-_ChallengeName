@@ -1,0 +1,20 @@
+CONTRIBUTION LOG
+File: Test_Contribution.txt
+
+Please append a new entry at the end of this file for each contribution. Keep one entry per block and do not edit other people's entries.
+
+Format (copy one block and fill it in):
+- Name:
+- GitHub:
+- Date (YYYY-MM-DD):
+- What I added/changed (one short line):
+- Commit / PR link (optional):
+
+Example:
+- Name: Mouaadh Waness
+- GitHub: MouaadhW
+- Date: 2025-11-29
+- What I added/changed: Created test contribution file and template
+- Commit / PR link: https://github.com/owner/repo/commit/abcdef
+
+----- (add new entries below this line) -----
